@@ -3,8 +3,8 @@ module github.com/zinrai/pageshot
 go 1.26.0
 
 require (
-	github.com/chromedp/cdproto v0.161.1
-	github.com/chromedp/chromedp v0.24.3
+	github.com/chromedp/cdproto v0.161.4
+	github.com/chromedp/chromedp v0.24.8
 	golang.org/x/image v0.48.0
 )
 
